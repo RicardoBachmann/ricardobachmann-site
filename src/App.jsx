@@ -41,9 +41,9 @@ function App() {
               <p>
                 My work maps dependency chains between these actors & agents,
                 making visible the material entanglements that shape geo-social
-                conflicts—and that traditional maps systematically hide. Working
+                conflicts and that traditional maps systematically hide. Working
                 at the intersection of cartographic design, earth systems
-                science, and investigative research—I trace atmospheric
+                science, and investigative research I trace atmospheric
                 processes, infrastructural networks, and material flows to
                 produce counter-cartographies that reveal how territorial
                 conflicts are materially grounded.{" "}
