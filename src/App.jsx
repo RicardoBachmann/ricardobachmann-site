@@ -46,7 +46,7 @@ function App() {
                 science, and investigative research I trace atmospheric
                 processes, infrastructural networks, and material flows to
                 produce counter-cartographies that reveal how territorial
-                conflicts are materially grounded.{" "}
+                conflicts are materially grounded .{" "}
               </p>
             </p>
           </div>
